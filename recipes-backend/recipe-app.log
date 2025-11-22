@@ -1,0 +1,13 @@
+2025-11-10T01:01:31.050+05:30  INFO 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-10T01:01:31.060+05:30 DEBUG 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists recipe_ingredients cascade 
+2025-11-10T01:01:31.065+05:30 DEBUG 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists recipe_instructions cascade 
+2025-11-10T01:01:31.065+05:30 DEBUG 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists recipe_meal_type cascade 
+2025-11-10T01:01:31.065+05:30 DEBUG 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists recipe_tags cascade 
+2025-11-10T01:01:31.066+05:30 DEBUG 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists recipes cascade 
+2025-11-10T01:01:31.073+05:30  INFO 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-10T01:01:31.075+05:30  INFO 7918 --- [RecipesBackend] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

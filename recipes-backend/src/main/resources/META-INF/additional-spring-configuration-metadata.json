@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "recipes.external.url",
+  "type": "java.lang.String",
+  "description": "A description for 'recipes.external.url'"
+}]}
